@@ -4,93 +4,93 @@ See [README.md](https://github.com/robo-technical-group/pxt-arcade-info-screens)
 
 ## Interfaces
 
-- [`CursorOptions`](CursorOptions.md)
-- [`MovingSpriteOptions`](MovingSpriteOptions.md)
-- [`StringPrintOptions`](StringPrintOptions.md)
-- [`StringArrayPrintOptions`](StringArrayPrintOptions.md)
-- [`String2dArrayPrintOptions`](String2dArrayPrintOptions.md)
+- [`CursorOptions`](./CursorOptions)
+- [`MovingSpriteOptions`](./MovingSpriteOptions)
+- [`StringPrintOptions`](./StringPrintOptions)
+- [`StringArrayPrintOptions`](./StringArrayPrintOptions)
+- [`String2dArrayPrintOptions`](./String2dArrayPrintOptions)
 
 ## Enumerations
 
-- [`FooterLocation`](FooterLocation.md)
-- [`SpriteDirection`](SpriteDirection.md)
-- [`SpriteMode`](SpriteMode.md)
-- [`SpriteType`](SpriteType.md)
+- [`FooterLocation`](./FooterLocation)
+- [`SpriteDirection`](./SpriteDirection)
+- [`SpriteMode`](./SpriteMode)
+- [`SpriteType`](./SpriteType)
 
 ## `RotatingScreens` class
 
-- [`constructor(string[], number?, string?[][], number?, string?, number?, string?[][], number?, number?, number?)`](RotatingScreens.constructor.md)
+- [`constructor(string[], number?, string?[][], number?, string?, number?, string?[][], number?, number?, number?)`](./RotatingScreens.constructor)
 - **Properties**
-  - [`backImage`](RotatingScreens.backImage.md)
-  - [`canvas`](RotatingScreens.canvas.md)
-  - [`delay`](RotatingScreens.delay.md)
-  - [`footer`](RotatingScreens.footer.md)
-  - [`headlines`](RotatingScreens.headlines.md)
-  - [`midText`](RotatingScreens.midText.md)
-  - [`movingSpriteOptions`](RotatingScreens.movingSpriteOptions.md)
-  - [`nextTime`](RotatingScreens.nextTime.md)
-  - [`sequentialSprites`](RotatingScreens.sequentialSprites.md)
-  - [`titles`](RotatingScreens.titles.md)
+  - [`backImage`](./RotatingScreens.backImage)
+  - [`canvas`](./RotatingScreens.canvas)
+  - [`delay`](./RotatingScreens.delay)
+  - [`footer`](./RotatingScreens.footer)
+  - [`headlines`](./RotatingScreens.headlines)
+  - [`midText`](./RotatingScreens.midText)
+  - [`movingSpriteOptions`](./RotatingScreens.movingSpriteOptions)
+  - [`nextTime`](./RotatingScreens.nextTime)
+  - [`sequentialSprites`](./RotatingScreens.sequentialSprites)
+  - [`titles`](./RotatingScreens.titles)
 - **Public methods**
-  - [`addHeadlines(string[])`](RotatingScreens.addHeadlines.md)
-  - [`addMovingSprite(Image)`](RotatingScreens.addMovingSprite.md)
-  - [`addMidText(string[])`](RotatingScreens.addMidText.md)
-  - [`addStaticSprite(StaticSpriteOptions)`](RotatingScreens.addStaticSprite.md)
-  - [`build`](RotatingScreens.build.md)
-  - [`clearMovingSprites`](RotatingScreens.clearMovingSprites)
-  - [`destroySprites`](RotatingScreens.destroySprites.md)
-  - [`rebuild`](RotatingScreens.rebuild.md)
-  - [`release`](RotatingScreens.release.md)
-  - [`refresh`](RotatingScreens.refresh.md)
-  - [`rotate`](RotatingScreens.rotate.md)
-  - [`setTitles`](RotatingScreens.setTitles.md)
-  - [`showScrollingSprite`](RotatingScreens.showScrollingSprite.md)
+  - [`addHeadlines(string[])`](./RotatingScreens.addHeadlines)
+  - [`addMovingSprite(Image)`](./RotatingScreens.addMovingSprite)
+  - [`addMidText(string[])`](./RotatingScreens.addMidText)
+  - [`addStaticSprite(StaticSpriteOptions)`](./RotatingScreens.addStaticSprite)
+  - [`build`](./RotatingScreens.build)
+  - [`clearMovingSprites`](./RotatingScreens.clearMovingSprites)
+  - [`destroySprites`](./RotatingScreens.destroySprites)
+  - [`rebuild`](./RotatingScreens.rebuild)
+  - [`release`](./RotatingScreens.release)
+  - [`refresh`](./RotatingScreens.refresh)
+  - [`rotate`](./RotatingScreens.rotate)
+  - [`setTitles`](./RotatingScreens.setTitles)
+  - [`showScrollingSprite`](./RotatingScreens.showScrollingSprite)
 
 ## `OptionScreen` class
 
 Inherits from `RotatingScreens`.
 
-- [`constructor(string[], number?, string?[][], number?, string?[][], number?, boolean?, number?, number?)`](OptionScreen.constructor.md)
+- [`constructor(string[], number?, string?[][], number?, string?[][], number?, boolean?, number?, number?)`](./OptionScreen.constructor)
 - **Properties**
-  - [`cursor`](OptionScreen.cursor.md)
-  - [`done`](OptionScreen.done.md)
-  - [`doneText`](OptionScreen.doneText.md)
-  - [`options`](OptionScreen.options.md)
-  - [`selections`](OptionScreen.selections.md)
-  - [`showNext`](OptionScreen.showNext.md)
-  - [`showPrevious`](OptionScreen.showPrevious.md) 
+  - [`cursor`](./OptionScreen.cursor)
+  - [`done`](./OptionScreen.done)
+  - [`doneText`](./OptionScreen.doneText)
+  - [`options`](./OptionScreen.options)
+  - [`selections`](./OptionScreen.selections)
+  - [`showNext`](./OptionScreen.showNext)
+  - [`showPrevious`](./OptionScreen.showPrevious) 
 - **Public methods**
-  - [`addOption(string[])`](OptionScreen.addOption.md)
-  - [`getSelection(number?)`](OptionScreen.getSelection.md)
-  - [`moveCursorDown`](OptionScreen.moveCursorDown.md)
-  - [`moveCursorLeft`](OptionScreen.moveCursorLeft.md)
-  - [`moveCursorRight`](OptionScreen.moveCursorRight.md)
-  - [`moveCursorUp`](OptionScreen.moveCursorUp.md)
-  - [`select`](OptionScreen.select.md)
-  - [`setSelection(number?, number?)`](OptionScreen.setSelection.md)
+  - [`addOption(string[])`](./OptionScreen.addOption)
+  - [`getSelection(number?)`](./OptionScreen.getSelection)
+  - [`moveCursorDown`](./OptionScreen.moveCursorDown)
+  - [`moveCursorLeft`](./OptionScreen.moveCursorLeft)
+  - [`moveCursorRight`](./OptionScreen.moveCursorRight)
+  - [`moveCursorUp`](./OptionScreen.moveCursorUp)
+  - [`select`](./OptionScreen.select)
+  - [`setSelection(number?, number?)`](./OptionScreen.setSelection)
 
 ## `OptionScreenCollection` class
 
 Inherits from `OptionScreen`.
 
-- [`constructor(string[], number?, string?[][], number?, number?, number?)`](OptionScreenCollection.constructor.md)
+- [`constructor(string[], number?, string?[][], number?, number?, number?)`](./OptionScreenCollection.constructor)
 - **Properties**
-  - [`currScreen`](OptionScreenCollection.currScreen.md)
-  - [`selections`](OptionScreenCollection.selections.md)
-  - [`selectionsAllScrens`](OptionScreenCollection.selectionsAllScreens.md)
-  - [`tabs`](OptionScreenCollection.tabs.md)
+  - [`currScreen`](./OptionScreenCollection.currScreen)
+  - [`selections`](./OptionScreenCollection.selections)
+  - [`selectionsAllScrens`](./OptionScreenCollection.selectionsAllScreens)
+  - [`tabs`](./OptionScreenCollection.tabs)
 - **Public methods**
-  - [`addScreen(string, string[][], boolean)`](OptionScreenCollection.addScreen.md)
-  - [`getSelection(number?)`](OptionScreenCollection.getSelection.md)
-  - [`setSelection(number?, number?)`](OptionScreenCollection.setSelection.md)
-  - [`setSelectionForScreen(number, number? number?)`](OptionScreenCollection.setSelectionsForScreen.md)
+  - [`addScreen(string, string[][], boolean)`](./OptionScreenCollection.addScreen)
+  - [`getSelection(number?)`](./OptionScreenCollection.getSelection)
+  - [`setSelection(number?, number?)`](./OptionScreenCollection.setSelection)
+  - [`setSelectionForScreen(number, number? number?)`](./OptionScreenCollection.setSelectionsForScreen)
 
 ## `SplashScreens` class
 
 Inherits from `RotatingScreens`.
 
-- [`constructor(string[], number?, string?[][], number?, string?, number?, string?[][], number?, number?, number?)`](SplashScreens.constructor.md)
+- [`constructor(string[], number?, string?[][], number?, string?, number?, string?[][], number?, number?, number?)`](./SplashScreens.constructor)
 - **Properties**
-  - [`instructions`](SplashScreens.instructions.md)
+  - [`instructions`](./SplashScreens.instructions)
 - **Public methods**
-  - [`addInstructionsList`](SplashScreens.addInstructionsList.md)
+  - [`addInstructionsList`](./SplashScreens.addInstructionsList)
